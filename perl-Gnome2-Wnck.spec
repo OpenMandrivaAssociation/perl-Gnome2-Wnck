@@ -11,6 +11,7 @@ Group:		Development/GNOME and GTK+
 Url:		https://gtk2-perl.sf.net/
 Source0:	http://prdownloads.sourceforge.net/gtk2-perl/%{upstream_name}-%{upstream_version}.tar.bz2
 
+BuildRequires:	make
 BuildRequires:  libwnck-devel >= 2.19.5
 BuildRequires:	perl-devel
 BuildRequires:  perl-ExtUtils-Depends
